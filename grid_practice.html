@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .grid-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      /* 3 equal columns */
+      column-gap: 10px;
+      row-gap: 40px;
+
+
+      /* space between grid items */
+    }
+
+    .item {
+      background: lightblue;
+      padding: 20px;
+      text-align: center;
+      height: 200px;
+    }
+
+    .item2 {
+      background: rgb(242, 121, 91);
+      padding: 20px;
+      text-align: center;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 200px 200px 200px;
+      column-gap: 20px;
+      
+    }
+    .profile {
+  width: 200px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+  vertical-align: top;
+  margin-right: 15px;
+}
+.profile-picture {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+  </style>
+</head>
+
+<body>
+  <div class="grid-container">
+    <div class="item">1</div>
+    <div class="item2">2</div>
+    <div class="item">3</div>
+    <div style="background-color: lightgreen;" class="item">1</div>
+    <div style="background-color: rgb(232, 232, 101);" class="item2">2</div>
+    <div style="background-color: lightgreen;" class="item">3</div>
+  </div>
+
+  <div class="grid">
+    <div class="profile">
+      <img style="height: 200px;width: 200px;padding-top: 20px;" src="header img/funny-cat-1.jpg" alt="">
+      <p class="name">Oliver</p>
+    </div>
+    <div class="profile-picture">
+
+      <img style="height: 40px; padding-top: 10px;border-radius: 20px;display: inline-block;"
+        src="header img/images.jpg" alt="">
+
+      <p>2 mutual friends</p>
+
+
+    </div>
+
+    <button class="add_friend">
+      Add friend
+    </button>
+
+
+
+  </div>
+
+
+</body>
+
+</html>

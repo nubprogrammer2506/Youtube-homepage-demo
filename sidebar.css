@@ -1,0 +1,30 @@
+.Sidebar{
+    position: fixed;
+    width: 74px;
+    top: 55px;
+    left: 0;
+    bottom: 0;
+    
+   
+    
+}
+.sidebar-links{
+    height: 76px;
+    border-radius: 10px;
+    cursor: pointer;
+
+}
+.sidebar-links:hover{
+    background-color: rgb(249, 241, 241);
+}
+
+.sidebar-links img{
+    height: 30px;
+    padding-left: 23px;
+    padding-top: 20px;
+}
+.icon-tag{
+    text-align: center;
+    font-size: 11px;
+    font-family: 'Roboto', sans-serif;
+}

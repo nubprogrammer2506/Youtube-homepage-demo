@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       .search_container {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  max-width: 700px;
+}
+
+.search_box {
+  width: 100%;
+  height: 36px;
+  padding: 0 60px 0 15px; /* Extra space on right */
+  border-radius: 100px;
+  font-size: 16px;
+  border: 1px solid rgb(190, 184, 184);
+  background-color: #f9f9f9;
+  outline: none;
+}
+
+.search-icon {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 24px;
+  opacity: 0.7;
+  cursor: pointer;
+  padding-left: 12px;
+
+  /* Draw separator line before the icon */
+  border-left: 1px solid rgb(200, 200, 200);
+
+  /* Visually center it inside the padded right area */
+  padding-right: 6px;
+}
+
+
+
+    </style>
+</head>
+<body>
+
+<div class="search_container">
+  <input class="search_box" type="text" placeholder="Search">
+  <img class="search-icon" src="header img/search.svg" alt="Search">
+</div>
+<button class="voice-search">
+  <img src="header img/voice-search-icon.svg">
+</button>
+
+
+    
+</body>
+</html>
